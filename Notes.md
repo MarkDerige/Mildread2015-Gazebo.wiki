@@ -1,3 +1,5 @@
+### 2016-12-11
+
 In order to get the omni-wheels to work correctly, Gazebo 6.6 must be installed with the following fix.
 https://bitbucket.org/osrf/gazebo/issues/2068/directional-friction-still-broken
 
