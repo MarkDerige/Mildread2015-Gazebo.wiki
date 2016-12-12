@@ -9,7 +9,7 @@ I installed with the following installation versions. Set with "$ hg up <version
 * SDFormat: sdf3
 * Gazebo: gazebo6
 
-Changed made to: /tmp/gazebo/gazebo/physics/ode/ODEPhysics.cc
+Change made to: /tmp/gazebo/gazebo/physics/ode/ODEPhysics.cc
 
 `diff -r 6d8c132aef65 gazebo/physics/ode/ODEPhysics.cc`  
 `--- a/gazebo/physics/ode/ODEPhysics.cc	Fri Oct 07 14:51:19 2016 -0700`  
