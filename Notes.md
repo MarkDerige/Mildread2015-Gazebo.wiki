@@ -1,7 +1,7 @@
 In order to get the omni-wheels to work correctly, Gazebo 6.6 must be installed with the following fix.
 https://bitbucket.org/osrf/gazebo/issues/2068/directional-friction-still-broken
 
-Gazebo installation can be found here:
+Gazebo installation instructions can be found here:
 http://gazebosim.org/tutorials?tut=install_from_source
 
 I installed with the following installation versions. Set with "$ hg up <version>"
